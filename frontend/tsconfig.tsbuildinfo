@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/Layout.tsx","./src/components/MetricControls.tsx","./src/components/ui.tsx","./src/lib/api.ts","./src/lib/auth.tsx","./src/lib/hooks.ts","./src/pages/Assistant.tsx","./src/pages/Dashboard.tsx","./src/pages/Data.tsx","./src/pages/Explorer.tsx","./src/pages/Login.tsx","./src/pages/Team.tsx"],"version":"5.7.3"}
